@@ -1,0 +1,252 @@
+/* ============================================
+   SRM AUDIT PLATFORM — MAIN STYLESHEET
+   ============================================ */
+
+:root {
+    --primary: #0d6efd;
+    --sidebar-bg: #1a1d23;
+    --sidebar-hover: #2d3748;
+    --sidebar-active: #0d6efd;
+    --card-shadow: 0 2px 12px rgba(0,0,0,.08);
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    font-size: 14px;
+    background: #f0f2f5;
+}
+
+/* ---- SIDEBAR ---- */
+.sidebar {
+    background: var(--sidebar-bg) !important;
+    min-height: calc(100vh - 56px);
+    overflow-y: auto;
+}
+
+.sidebar-section-title {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #6b7280;
+    text-transform: uppercase;
+    padding: 6px 8px 4px;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 12px;
+    color: #cbd5e0;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-bottom: 2px;
+    transition: all .2s;
+    font-size: 13.5px;
+}
+
+.sidebar-link:hover {
+    background: var(--sidebar-hover);
+    color: #fff;
+    text-decoration: none;
+}
+
+.sidebar-link.active,
+.sidebar-link:focus {
+    background: var(--sidebar-active);
+    color: #fff;
+}
+
+.sidebar-link i {
+    width: 18px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* ---- CARDS ---- */
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: var(--card-shadow);
+}
+
+.card-header {
+    border-radius: 10px 10px 0 0 !important;
+    font-weight: 600;
+}
+
+/* ---- STAT CARDS ---- */
+.stat-card {
+    border-radius: 12px;
+    padding: 20px 24px;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card .stat-icon {
+    font-size: 3rem;
+    opacity: .2;
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.stat-card .stat-value {
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.stat-card .stat-label {
+    font-size: 12px;
+    opacity: .85;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ---- RISK MATRIX ---- */
+.risk-matrix-table td {
+    width: 90px;
+    height: 60px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 11px;
+    font-weight: 600;
+    border: 2px solid #fff;
+    border-radius: 4px;
+    cursor: default;
+}
+
+/* ---- NIST FUNCTION BADGES ---- */
+.badge-identify  { background:#3b82f6; }
+.badge-protect   { background:#10b981; }
+.badge-detect    { background:#f59e0b; color:#000; }
+.badge-respond   { background:#ef4444; }
+.badge-recover   { background:#8b5cf6; }
+
+.nist-identify  { border-left: 4px solid #3b82f6; }
+.nist-protect   { border-left: 4px solid #10b981; }
+.nist-detect    { border-left: 4px solid #f59e0b; }
+.nist-respond   { border-left: 4px solid #ef4444; }
+.nist-recover   { border-left: 4px solid #8b5cf6; }
+
+/* ---- STATUS BADGES ---- */
+.status-compliant     { background:#d1fae5; color:#065f46; border:1px solid #6ee7b7; }
+.status-partial       { background:#fef3c7; color:#92400e; border:1px solid #fcd34d; }
+.status-noncompliant  { background:#fee2e2; color:#7f1d1d; border:1px solid #fca5a5; }
+.status-na            { background:#f3f4f6; color:#374151; border:1px solid #d1d5db; }
+
+/* ---- AI CHAT ---- */
+.chat-container {
+    height: 450px;
+    overflow-y: auto;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 16px;
+    background: #fafafa;
+}
+
+.chat-bubble {
+    max-width: 80%;
+    padding: 10px 14px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    font-size: 13.5px;
+    line-height: 1.5;
+}
+
+.chat-bubble.user {
+    background: #0d6efd;
+    color: #fff;
+    margin-left: auto;
+    border-bottom-right-radius: 4px;
+}
+
+.chat-bubble.ai {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-bottom-left-radius: 4px;
+}
+
+.chat-bubble.ai .ai-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #6b7280;
+    margin-bottom: 4px;
+    display: block;
+}
+
+/* ---- PAGE HEADER ---- */
+.page-header {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.page-header h1 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* ---- TABLE IMPROVEMENTS ---- */
+.table th {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    font-weight: 700;
+    background: #f8fafc;
+}
+
+/* ---- COMPLIANCE GAUGE ---- */
+.compliance-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    font-weight: 700;
+    border: 8px solid;
+    margin: 0 auto;
+}
+
+/* ---- FINDING CARD ---- */
+.finding-card {
+    border-radius: 8px;
+    border-left: 5px solid;
+    padding: 14px 16px;
+    background: #fff;
+    margin-bottom: 12px;
+}
+
+.finding-card.critical { border-color: #1a1a2e; }
+.finding-card.high     { border-color: #dc3545; }
+.finding-card.medium   { border-color: #ffc107; }
+.finding-card.low      { border-color: #198754; }
+
+/* ---- LOADING ---- */
+.spinner-overlay {
+    position: fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .sidebar { width: 100% !important; min-width: unset !important; }
+    .d-flex { flex-direction: column; }
+}
